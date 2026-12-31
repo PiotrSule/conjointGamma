@@ -1,0 +1,21 @@
+Package: conjointGamma
+Type: Package
+Title: Fast Bivariate and Trivariate Gamma Random Number Generation via Conjoint Summands
+Version: 0.1.0
+Authors@R: person("Piotr", "Sulewski", email = "piotr.suylewski@upsl.edu.pl", role = c("aut", "cre"))
+Description: Implements fast, exact pseudo-random number generators for three-parameter
+    bivariate and trivariate gamma distributions based on the conjoint summand methodology.
+    Includes an arithmetic-optimized generator for integer shape parameters (Erlang distribution)
+    using logarithmic product identities, as well as general quantile-free convolution
+    generators for arbitrary positive shape parameters, antithetic negative correlation
+    coupling, and analytical control over trivariate co-skewness.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Suggests:
+    copula,
+    MASS,
+    microbenchmark
+Imports:
+    stats
+Config/roxygen2/version: 8.1.1

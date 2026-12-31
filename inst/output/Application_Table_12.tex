@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Reproducible solvency risk estimates ($\mathrm{VaR}_{0.99}$ and $\mathrm{ES}_{0.99}$ in million EUR), empirical trivariate co-skewness $\hat{\mu}_{1,1,1}^{(G)}$, and median execution times (in ms) for $N = 10^6$ aggregate loss scenarios (\texttt{set.seed(2026)}).}
+\label{tab:application}
+\begin{tabular}{lccccc}
+\toprule
+Model / Regime & $\hat{\mu}_{1,1,1}^{(G)}$ & $\mathrm{VaR}_{0.99}$ & $\mathrm{ES}_{0.99}$ & Time (ms) & Speedup \\
+\midrule
+Method 1 (Erlang, $k_0 = 1$)        & 60.96 & 84.72 & 94.70 & 340.8 & $9.50\times$ \\
+Method 2 (Low $\alpha_0 = 0.0$)     & -0.19 & 83.58 & 92.67 & 491.8 & $6.58\times$ \\
+Method 2 (High $\alpha_0 = 1.0$)    & 60.07 & 84.57 & 94.65 & 592.9 & $5.46\times$ \\
+Direct NORTA                      & 34.98 & 82.57 & 91.36 & 3254.1 & $0.99\times$ \\
+Gaussian Copula (Benchmark)       & 34.63 & 82.66 & 91.42 & 3236.2 & $1.00\times$ \\
+Clayton Copula                    & -11.80 & 75.76 & 81.89 & 3698.3 & $0.88\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

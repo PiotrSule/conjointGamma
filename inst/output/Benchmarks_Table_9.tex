@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Execution time benchmarks (in milliseconds) for generating $N = 10^5$ bivariate and trivariate gamma vectors in R ($30$ replications), comparing the proposed methods against the Schmeiser--Lal algorithm (2D), Direct NORTA, Gaussian copula, and Clayton copula generators.}
+\label{tab:benchmarks}
+\begin{tabular}{llcccc}
+\toprule
+Dimension & Method & Median (ms) & IQR (ms) & Speedup & KS $p$-value \\
+\midrule
+Bivariate  & Method 1 (Erlang)   & 17.39 & 0.71 & $12.29\times$ & 0.970 \\
+           & Method 2 (Conjoint) & 27.76 & 0.32 & $7.70\times$ & 0.702 \\
+           & Schmeiser--Lal      & 43.47 & 0.44 & $4.92\times$ & 0.911 \\
+           & Direct NORTA        & 212.07 & 1.68 & $1.01\times$ & 0.992 \\
+           & Gaussian Copula     & 213.78 & 2.33 & $1.00\times$ & 0.179 \\
+           & Clayton Copula      & 247.35 & 6.81 & $0.86\times$ & 0.024 \\
+\midrule
+Trivariate & Method 1 (Erlang)   & 36.74 & 1.17 & $9.25\times$ & 0.630 \\
+           & Method 2 (Conjoint) & 61.35 & 1.27 & $5.54\times$ & 0.313 \\
+           & Direct NORTA        & 336.82 & 8.22 & $1.01\times$ & 0.140 \\
+           & Gaussian Copula     & 339.72 & 6.57 & $1.00\times$ & 0.415 \\
+           & Clayton Copula      & 388.31 & 13.56 & $0.87\times$ & 0.969 \\
+\bottomrule
+\end{tabular}
+\end{table}

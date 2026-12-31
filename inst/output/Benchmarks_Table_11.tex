@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\caption{Trivariate sensitivity analysis of median execution times (in ms, $N = 10^5$, $30$ replications) and maximum absolute correlation error ($\max_{i<j}|\hat{\rho}_{ij} - \rho_{ij}|$ of Method~2) across diverse parameter regimes: Method~1 (Erlang), Method~2 (Conjoint), Direct NORTA, Gaussian copula (GC), and Clayton copula (CC).}
+\label{tab:sensitivity_3d}
+\begin{tabular}{lcccccccc}
+\toprule
+Regime & $(\alpha_1, \alpha_2, \alpha_3)$ & $(\rho_{12}, \rho_{13}, \rho_{23})$ & Max Err. & M1 & M2 & NORTA & GC & CC \\
+\midrule
+Small shapes ($\alpha_j \le 1$) & $(0.6, 0.8, 1.0)$ & $(+0.30, +0.20, +0.40)$ & 0.0092 & -- & 73.95 & 448.11 & 448.93 & 487.60 \\
+Asymmetric shapes            & $(2.5, 7.5, 15.0)$ & $(+0.40, +0.30, +0.50)$ & 0.0017 & -- & 59.81 & 374.91 & 378.72 & 421.10 \\
+High equicorrelation         & $(10.0, 10.0, 10.0)$ & $(+0.80, +0.80, +0.80)$ & 0.0028 & 28.83 & 34.32 & 348.42 & 351.65 & 399.32 \\
+Large shapes ($\alpha_j = 50$) & $(50.0, 50.0, 50.0)$ & $(+0.60, +0.60, +0.60)$ & 0.0026 & 122.66 & 25.34 & 426.97 & 425.73 & 474.27 \\
+Negative correlations        & $(5.0, 5.0, 5.0)$ & $(-0.35, -0.35, +0.40)$ & 0.0333 & -- & 606.04 & 316.56 & 319.25 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

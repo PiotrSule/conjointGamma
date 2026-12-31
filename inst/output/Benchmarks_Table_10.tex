@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Sensitivity analysis of median execution times (in ms, $N = 10^5$, $30$ replications) and empirical correlation accuracy ($\hat{\rho}$ of Method~2) across diverse parameter regimes: Method~1 (Erlang), Method~2 (Conjoint), Schmeiser--Lal (SL), Direct NORTA, Gaussian copula (GC), and Clayton copula (CC).}
+\label{tab:sensitivity}
+\begin{tabular}{lccccccccc}
+\toprule
+Regime & $(\alpha_1, \alpha_2)$ & $\rho$ & $\hat{\rho}$ & M1 & M2 & SL & NORTA & GC & CC \\
+\midrule
+Small shapes ($\alpha < 1$)  & $(0.5, 0.8)$ & $+0.50$ & $+0.501$ & -- & 38.05 & 58.04 & 306.43 & 306.55 & 337.38 \\
+Asymmetric shapes            & $(2.5, 12.0)$ & $+0.40$ & $+0.404$ & -- & 28.01 & 47.78 & 249.58 & 251.43 & 287.22 \\
+Large shapes ($\alpha = 50$) & $(50.0, 50.0)$ & $+0.80$ & $+0.801$ & 80.03 & 18.61 & 33.49 & 281.35 & 283.53 & 317.16 \\
+Negative correlation         & $(5.0, 5.0)$ & $-0.50$ & $-0.497$ & -- & 496.70 & -- & 211.87 & 213.62 & 201.90 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -14,11 +14,16 @@
 
 ## Installation
 
-You can install the development version of `conjointGamma` directly from GitHub using `devtools` or `remotes`:
+You can install the development version of `conjointGamma` directly from GitHub using `pak` or `remotes`:
 
-  ```r
-# install.packages("devtools")
-devtools::install_github("PiotrSule/conjointGamma")
+```r
+# Option 1: using pak (recommended)
+# install.packages("pak")
+pak::pak("PiotrSule/conjointGamma")
+
+# Option 2: using remotes
+# install.packages("remotes")
+remotes::install_github("PiotrSule/conjointGamma")
 ```
 
 ## Quick Start & Examples
